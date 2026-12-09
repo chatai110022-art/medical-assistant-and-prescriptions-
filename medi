@@ -1,0 +1,9798 @@
+[
+{
+"id": "paracetamol",
+"genericName": "Paracetamol",
+"aliases": [
+"Panadol",
+"Calpol"
+],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Syrup",
+"Drops",
+"Injection (IV)",
+"Suppository"
+],
+"strengths": [
+"500 mg",
+"650 mg",
+"1000 mg",
+"120 mg/5 ml",
+"250 mg/5 ml",
+"100 mg/ml",
+"1000 mg/100 ml",
+"80 mg",
+"125 mg",
+"250 mg"
+],
+"routes": [
+"po",
+"iv",
+"pr"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ibuprofen",
+"genericName": "Ibuprofen",
+"aliases": [
+"Brufen"
+],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"200 mg",
+"400 mg",
+"600 mg",
+"100 mg/5 ml",
+"200 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "diclofenac",
+"genericName": "Diclofenac",
+"aliases": [
+"Voltral"
+],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Injection (IM)",
+"Gel",
+"Suppository",
+"Eye drops"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"75 mg",
+"100 mg",
+"75 mg/3 ml",
+"1%",
+"1.16%",
+"12.5 mg",
+"0.1%"
+],
+"routes": [
+"po",
+"im",
+"topical",
+"pr",
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "naproxen",
+"genericName": "Naproxen",
+"aliases": [
+"Synflex"
+],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"250 mg",
+"275 mg",
+"500 mg",
+"550 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mefenamic-acid",
+"genericName": "Mefenamic acid",
+"aliases": [
+"Ponstan"
+],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Capsule",
+"Syrup"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"50 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ketorolac",
+"genericName": "Ketorolac",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"10 mg",
+"30 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "celecoxib",
+"genericName": "Celecoxib",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"100 mg",
+"200 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "etoricoxib",
+"genericName": "Etoricoxib",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"60 mg",
+"90 mg",
+"120 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "meloxicam",
+"genericName": "Meloxicam",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"7.5 mg",
+"15 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "piroxicam",
+"genericName": "Piroxicam",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "indomethacin",
+"genericName": "Indomethacin",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule",
+"Suppository"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po",
+"pr"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "aceclofenac",
+"genericName": "Aceclofenac",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nimesulide",
+"genericName": "Nimesulide",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tramadol",
+"genericName": "Tramadol",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule",
+"Tablet",
+"Injection"
+],
+"strengths": [
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nalbuphine",
+"genericName": "Nalbuphine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Injection"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "morphine",
+"genericName": "Morphine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Injection",
+"Syrup"
+],
+"strengths": [
+"10 mg",
+"15 mg",
+"30 mg",
+"10 mg/5 ml"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pethidine",
+"genericName": "Pethidine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Injection"
+],
+"strengths": [
+"50 mg",
+"100 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "codeine",
+"genericName": "Codeine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"15 mg",
+"30 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "aspirin",
+"genericName": "Aspirin",
+"aliases": [
+"Disprin",
+"Loprin"
+],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"75 mg",
+"81 mg",
+"150 mg",
+"300 mg",
+"325 mg",
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pregabalin",
+"genericName": "Pregabalin",
+"aliases": [
+"Lyrica"
+],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"75 mg",
+"100 mg",
+"150 mg",
+"200 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "gabapentin",
+"genericName": "Gabapentin",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule",
+"Tablet"
+],
+"strengths": [
+"100 mg",
+"300 mg",
+"400 mg",
+"600 mg",
+"800 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "amitriptyline",
+"genericName": "Amitriptyline",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"25 mg",
+"50 mg",
+"75 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "duloxetine",
+"genericName": "Duloxetine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"20 mg",
+"30 mg",
+"60 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "carbamazepine",
+"genericName": "Carbamazepine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"100 mg",
+"200 mg",
+"400 mg",
+"100 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "colchicine",
+"genericName": "Colchicine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.5 mg",
+"1 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "allopurinol",
+"genericName": "Allopurinol",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "febuxostat",
+"genericName": "Febuxostat",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"40 mg",
+"80 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "methocarbamol",
+"genericName": "Methocarbamol",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg",
+"750 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tizanidine",
+"genericName": "Tizanidine",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2 mg",
+"4 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "baclofen",
+"genericName": "Baclofen",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"25 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "thiocolchicoside",
+"genericName": "Thiocolchicoside",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"4 mg",
+"8 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "eperisone",
+"genericName": "Eperisone",
+"aliases": [],
+"class": "Analgesic / NSAID",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg",
+"150 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "amoxicillin",
+"genericName": "Amoxicillin",
+"aliases": [
+"Amoxil"
+],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Tablet",
+"Syrup",
+"Drops",
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"875 mg",
+"125 mg/5 ml",
+"250 mg/5 ml",
+"100 mg/ml",
+"1000 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "co-amoxiclav",
+"genericName": "Co-amoxiclav",
+"aliases": [
+"Augmentin"
+],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup",
+"Injection (IV)"
+],
+"strengths": [
+"375 mg",
+"625 mg",
+"1000 mg",
+"156.25 mg/5 ml",
+"312.5 mg/5 ml",
+"457 mg/5 ml",
+"600 mg",
+"1200 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ampicillin",
+"genericName": "Ampicillin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "flucloxacillin",
+"genericName": "Flucloxacillin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Syrup",
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"125 mg/5 ml",
+"250 mg/5 ml",
+"1000 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "penicillin-v",
+"genericName": "Penicillin V",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"125 mg/5 ml",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "benzathine-penicillin",
+"genericName": "Benzathine penicillin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection (IM)"
+],
+"strengths": [
+"600000 IU",
+"1200000 IU"
+],
+"routes": [
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "benzylpenicillin",
+"genericName": "Benzylpenicillin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1000000 IU",
+"5000000 IU"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefalexin",
+"genericName": "Cefalexin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Syrup"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"125 mg/5 ml",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefadroxil",
+"genericName": "Cefadroxil",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"500 mg",
+"1000 mg",
+"125 mg/5 ml",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefuroxime",
+"genericName": "Cefuroxime",
+"aliases": [
+"Zinnat"
+],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup",
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"125 mg/5 ml",
+"750 mg",
+"1500 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefixime",
+"genericName": "Cefixime",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"200 mg",
+"400 mg",
+"100 mg/5 ml",
+"200 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefpodoxime",
+"genericName": "Cefpodoxime",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"100 mg",
+"200 mg",
+"40 mg/5 ml",
+"50 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefaclor",
+"genericName": "Cefaclor",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Syrup"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"125 mg/5 ml",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefdinir",
+"genericName": "Cefdinir",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Syrup"
+],
+"strengths": [
+"300 mg",
+"125 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ceftriaxone",
+"genericName": "Ceftriaxone",
+"aliases": [
+"Rocephin"
+],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"1000 mg",
+"2000 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefotaxime",
+"genericName": "Cefotaxime",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ceftazidime",
+"genericName": "Ceftazidime",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"1000 mg",
+"2000 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefepime",
+"genericName": "Cefepime",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"500 mg",
+"1000 mg",
+"2000 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cefoperazone-sulbactam",
+"genericName": "Cefoperazone + Sulbactam",
+"aliases": [
+"Sulperazon"
+],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1000 mg",
+"2000 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "piperacillin-tazobactam",
+"genericName": "Piperacillin + Tazobactam",
+"aliases": [
+"Tazocin"
+],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"2.25 g",
+"4.5 g"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "meropenem",
+"genericName": "Meropenem",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "imipenem-cilastatin",
+"genericName": "Imipenem + Cilastatin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"500 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ertapenem",
+"genericName": "Ertapenem",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1 g"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "azithromycin",
+"genericName": "Azithromycin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Capsule",
+"Syrup",
+"Injection"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"200 mg/5 ml"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clarithromycin",
+"genericName": "Clarithromycin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"125 mg/5 ml",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "erythromycin",
+"genericName": "Erythromycin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"125 mg/5 ml",
+"200 mg/5 ml",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ciprofloxacin",
+"genericName": "Ciprofloxacin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"750 mg",
+"200 mg",
+"400 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levofloxacin",
+"genericName": "Levofloxacin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"750 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "moxifloxacin",
+"genericName": "Moxifloxacin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"400 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ofloxacin",
+"genericName": "Ofloxacin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"400 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "norfloxacin",
+"genericName": "Norfloxacin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "doxycycline",
+"genericName": "Doxycycline",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Tablet"
+],
+"strengths": [
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tetracycline",
+"genericName": "Tetracycline",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"250 mg",
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "minocycline",
+"genericName": "Minocycline",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "metronidazole",
+"genericName": "Metronidazole",
+"aliases": [
+"Flagyl"
+],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup",
+"Injection (IV)"
+],
+"strengths": [
+"200 mg",
+"250 mg",
+"400 mg",
+"500 mg",
+"200 mg/5 ml",
+"500 mg/100 ml"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tinidazole",
+"genericName": "Tinidazole",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "secnidazole",
+"genericName": "Secnidazole",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ornidazole",
+"genericName": "Ornidazole",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clindamycin",
+"genericName": "Clindamycin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Syrup",
+"Injection (IV)"
+],
+"strengths": [
+"150 mg",
+"300 mg",
+"75 mg/5 ml",
+"600 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "gentamicin",
+"genericName": "Gentamicin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"20 mg",
+"40 mg",
+"80 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "amikacin",
+"genericName": "Amikacin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"100 mg",
+"250 mg",
+"500 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "vancomycin",
+"genericName": "Vancomycin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "linezolid",
+"genericName": "Linezolid",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"600 mg",
+"600 mg/300 ml"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "teicoplanin",
+"genericName": "Teicoplanin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"200 mg",
+"400 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "colistin",
+"genericName": "Colistin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1000000 IU",
+"2000000 IU"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "co-trimoxazole",
+"genericName": "Co-trimoxazole",
+"aliases": [
+"Septran"
+],
+"class": "Antibiotic",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"120 mg",
+"480 mg",
+"960 mg",
+"240 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nitrofurantoin",
+"genericName": "Nitrofurantoin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fosfomycin",
+"genericName": "Fosfomycin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Sachet"
+],
+"strengths": [
+"3 g"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fusidic-acid",
+"genericName": "Fusidic acid",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Cream",
+"Tablet"
+],
+"strengths": [
+"2%",
+"250 mg"
+],
+"routes": [
+"topical",
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mupirocin",
+"genericName": "Mupirocin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Ointment"
+],
+"strengths": [
+"2%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "rifampicin",
+"genericName": "Rifampicin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"150 mg",
+"300 mg",
+"450 mg",
+"600 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "isoniazid",
+"genericName": "Isoniazid",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pyrazinamide",
+"genericName": "Pyrazinamide",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400 mg",
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ethambutol",
+"genericName": "Ethambutol",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"400 mg",
+"600 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "rifampicin-isoniazid",
+"genericName": "Rifampicin + Isoniazid",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"150/75 mg",
+"300/150 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "streptomycin",
+"genericName": "Streptomycin",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1 g"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dapsone",
+"genericName": "Dapsone",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "chloramphenicol",
+"genericName": "Chloramphenicol",
+"aliases": [],
+"class": "Antibiotic",
+"forms": [
+"Capsule",
+"Eye drops"
+],
+"strengths": [
+"250 mg",
+"0.5%"
+],
+"routes": [
+"po",
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fluconazole",
+"genericName": "Fluconazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Capsule",
+"Syrup"
+],
+"strengths": [
+"50 mg",
+"100 mg",
+"150 mg",
+"200 mg",
+"50 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "itraconazole",
+"genericName": "Itraconazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "terbinafine",
+"genericName": "Terbinafine",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Cream"
+],
+"strengths": [
+"250 mg",
+"1%"
+],
+"routes": [
+"po",
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ketoconazole",
+"genericName": "Ketoconazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Cream"
+],
+"strengths": [
+"200 mg",
+"2%"
+],
+"routes": [
+"po",
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clotrimazole",
+"genericName": "Clotrimazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Cream",
+"Pessary",
+"Lotion"
+],
+"strengths": [
+"1%",
+"100 mg",
+"200 mg",
+"500 mg"
+],
+"routes": [
+"topical",
+"pv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "miconazole",
+"genericName": "Miconazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Cream"
+],
+"strengths": [
+"2%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nystatin",
+"genericName": "Nystatin",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Suspension",
+"Tablet"
+],
+"strengths": [
+"100000 IU/ml",
+"500000 IU"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "griseofulvin",
+"genericName": "Griseofulvin",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"125 mg",
+"250 mg",
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "voriconazole",
+"genericName": "Voriconazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg",
+"200 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "albendazole",
+"genericName": "Albendazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Suspension"
+],
+"strengths": [
+"200 mg",
+"400 mg",
+"200 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mebendazole",
+"genericName": "Mebendazole",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Suspension"
+],
+"strengths": [
+"100 mg",
+"500 mg",
+"100 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ivermectin",
+"genericName": "Ivermectin",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"3 mg",
+"6 mg",
+"12 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "praziquantel",
+"genericName": "Praziquantel",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"600 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pyrantel-pamoate",
+"genericName": "Pyrantel pamoate",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Suspension"
+],
+"strengths": [
+"250 mg",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nitazoxanide",
+"genericName": "Nitazoxanide",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Suspension"
+],
+"strengths": [
+"500 mg",
+"100 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "permethrin",
+"genericName": "Permethrin",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Cream",
+"Lotion"
+],
+"strengths": [
+"5%",
+"1%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "benzyl-benzoate",
+"genericName": "Benzyl benzoate",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Lotion"
+],
+"strengths": [
+"25%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "chloroquine",
+"genericName": "Chloroquine",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"150 mg",
+"250 mg",
+"50 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "hydroxychloroquine",
+"genericName": "Hydroxychloroquine",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"400 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "artemether-lumefantrine",
+"genericName": "Artemether + Lumefantrine",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"20/120 mg",
+"80/480 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "artesunate",
+"genericName": "Artesunate",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"50 mg",
+"60 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "primaquine",
+"genericName": "Primaquine",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"7.5 mg",
+"15 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "quinine",
+"genericName": "Quinine",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "acyclovir",
+"genericName": "Acyclovir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet",
+"Cream",
+"Injection (IV)",
+"Suspension"
+],
+"strengths": [
+"200 mg",
+"400 mg",
+"800 mg",
+"5%",
+"250 mg",
+"500 mg",
+"200 mg/5 ml"
+],
+"routes": [
+"po",
+"topical",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "valacyclovir",
+"genericName": "Valacyclovir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "oseltamivir",
+"genericName": "Oseltamivir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"30 mg",
+"45 mg",
+"75 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tenofovir",
+"genericName": "Tenofovir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "entecavir",
+"genericName": "Entecavir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.5 mg",
+"1 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sofosbuvir",
+"genericName": "Sofosbuvir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "daclatasvir",
+"genericName": "Daclatasvir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"30 mg",
+"60 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sofosbuvir-velpatasvir",
+"genericName": "Sofosbuvir + Velpatasvir",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400/100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lamivudine",
+"genericName": "Lamivudine",
+"aliases": [],
+"class": "Antifungal / Antiparasitic / Antiviral",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100 mg",
+"150 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "omeprazole",
+"genericName": "Omeprazole",
+"aliases": [
+"Risek"
+],
+"class": "Gastrointestinal",
+"forms": [
+"Capsule",
+"Injection (IV)"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "esomeprazole",
+"genericName": "Esomeprazole",
+"aliases": [
+"Nexium"
+],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Capsule",
+"Injection (IV)"
+],
+"strengths": [
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pantoprazole",
+"genericName": "Pantoprazole",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lansoprazole",
+"genericName": "Lansoprazole",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"15 mg",
+"30 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "rabeprazole",
+"genericName": "Rabeprazole",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "famotidine",
+"genericName": "Famotidine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sucralfate",
+"genericName": "Sucralfate",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "domperidone",
+"genericName": "Domperidone",
+"aliases": [
+"Motilium"
+],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"10 mg",
+"5 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "metoclopramide",
+"genericName": "Metoclopramide",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ondansetron",
+"genericName": "Ondansetron",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Syrup",
+"Injection (IV)"
+],
+"strengths": [
+"4 mg",
+"8 mg",
+"4 mg/5 ml"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "granisetron",
+"genericName": "Granisetron",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"1 mg",
+"2 mg",
+"3 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "prochlorperazine",
+"genericName": "Prochlorperazine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "promethazine",
+"genericName": "Promethazine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Syrup",
+"Injection (IM)"
+],
+"strengths": [
+"10 mg",
+"25 mg",
+"5 mg/5 ml"
+],
+"routes": [
+"po",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dimenhydrinate",
+"genericName": "Dimenhydrinate",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cinnarizine",
+"genericName": "Cinnarizine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"75 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "betahistine",
+"genericName": "Betahistine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"8 mg",
+"16 mg",
+"24 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "hyoscine-butylbromide",
+"genericName": "Hyoscine butylbromide",
+"aliases": [
+"Buscopan"
+],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mebeverine",
+"genericName": "Mebeverine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"135 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "drotaverine",
+"genericName": "Drotaverine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"40 mg",
+"80 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dicyclomine",
+"genericName": "Dicyclomine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "loperamide",
+"genericName": "Loperamide",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"2 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "racecadotril",
+"genericName": "Racecadotril",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Sachet",
+"Capsule"
+],
+"strengths": [
+"10 mg",
+"30 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "oral-rehydration-salts-ors",
+"genericName": "Oral rehydration salts (ORS)",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Sachet"
+],
+"strengths": [
+"20.5 g"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "zinc-sulfate",
+"genericName": "Zinc sulfate",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"20 mg",
+"10 mg/5 ml",
+"20 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lactulose",
+"genericName": "Lactulose",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Syrup"
+],
+"strengths": [
+"3.35 g/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "bisacodyl",
+"genericName": "Bisacodyl",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Suppository"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po",
+"pr"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "senna",
+"genericName": "Senna",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"7.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ispaghula-husk",
+"genericName": "Ispaghula husk",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Sachet"
+],
+"strengths": [
+"3.5 g"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glycerin",
+"genericName": "Glycerin",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Suppository"
+],
+"strengths": [
+"1 g",
+"2 g",
+"4 g"
+],
+"routes": [
+"pr"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mesalazine",
+"genericName": "Mesalazine",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400 mg",
+"500 mg",
+"800 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ursodeoxycholic-acid",
+"genericName": "Ursodeoxycholic acid",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Capsule"
+],
+"strengths": [
+"150 mg",
+"300 mg",
+"250 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "simethicone",
+"genericName": "Simethicone",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet",
+"Drops"
+],
+"strengths": [
+"40 mg",
+"80 mg",
+"40 mg/ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "rifaximin",
+"genericName": "Rifaximin",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"400 mg",
+"550 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "octreotide",
+"genericName": "Octreotide",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Injection"
+],
+"strengths": [
+"50 mcg",
+"100 mcg",
+"500 mcg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "misoprostol",
+"genericName": "Misoprostol",
+"aliases": [],
+"class": "Gastrointestinal",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100 mcg",
+"200 mcg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "salbutamol",
+"genericName": "Salbutamol",
+"aliases": [
+"Ventolin"
+],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup",
+"Inhaler",
+"Nebuliser solution"
+],
+"strengths": [
+"2 mg",
+"4 mg",
+"2 mg/5 ml",
+"100 mcg",
+"2.5 mg",
+"5 mg"
+],
+"routes": [
+"po",
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levosalbutamol",
+"genericName": "Levosalbutamol",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup",
+"Inhaler",
+"Nebuliser solution"
+],
+"strengths": [
+"1 mg",
+"2 mg",
+"1 mg/5 ml",
+"50 mcg",
+"0.31 mg",
+"0.63 mg",
+"1.25 mg"
+],
+"routes": [
+"po",
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ipratropium",
+"genericName": "Ipratropium",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Inhaler",
+"Nebuliser solution"
+],
+"strengths": [
+"20 mcg",
+"250 mcg",
+"500 mcg"
+],
+"routes": [
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "salmeterol-fluticasone",
+"genericName": "Salmeterol + Fluticasone",
+"aliases": [
+"Seretide"
+],
+"class": "Respiratory / Allergy",
+"forms": [
+"Inhaler"
+],
+"strengths": [
+"25/50 mcg",
+"25/125 mcg",
+"25/250 mcg"
+],
+"routes": [
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "budesonide-formoterol",
+"genericName": "Budesonide + Formoterol",
+"aliases": [
+"Symbicort"
+],
+"class": "Respiratory / Allergy",
+"forms": [
+"Inhaler"
+],
+"strengths": [
+"80/4.5 mcg",
+"160/4.5 mcg",
+"320/9 mcg"
+],
+"routes": [
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "budesonide",
+"genericName": "Budesonide",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Inhaler",
+"Nebuliser solution"
+],
+"strengths": [
+"100 mcg",
+"200 mcg",
+"0.25 mg",
+"0.5 mg"
+],
+"routes": [
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "beclometasone",
+"genericName": "Beclometasone",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Inhaler"
+],
+"strengths": [
+"50 mcg",
+"100 mcg",
+"250 mcg"
+],
+"routes": [
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fluticasone",
+"genericName": "Fluticasone",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Inhaler",
+"Nasal spray/drops"
+],
+"strengths": [
+"50 mcg",
+"125 mcg",
+"250 mcg"
+],
+"routes": [
+"inh",
+"nasal"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mometasone",
+"genericName": "Mometasone",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Nasal spray/drops",
+"Cream"
+],
+"strengths": [
+"50 mcg",
+"0.1%"
+],
+"routes": [
+"nasal",
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tiotropium",
+"genericName": "Tiotropium",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Inhaler"
+],
+"strengths": [
+"18 mcg"
+],
+"routes": [
+"inh"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "montelukast",
+"genericName": "Montelukast",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Sachet"
+],
+"strengths": [
+"4 mg",
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "theophylline",
+"genericName": "Theophylline",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100 mg",
+"200 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "aminophylline",
+"genericName": "Aminophylline",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"250 mg"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "acetylcysteine",
+"genericName": "Acetylcysteine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Sachet",
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"600 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "carbocisteine",
+"genericName": "Carbocisteine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Capsule",
+"Syrup"
+],
+"strengths": [
+"375 mg",
+"125 mg/5 ml",
+"250 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ambroxol",
+"genericName": "Ambroxol",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"30 mg",
+"15 mg/5 ml",
+"30 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "bromhexine",
+"genericName": "Bromhexine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"8 mg",
+"4 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "guaifenesin",
+"genericName": "Guaifenesin",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Syrup"
+],
+"strengths": [
+"100 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dextromethorphan",
+"genericName": "Dextromethorphan",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Syrup"
+],
+"strengths": [
+"7.5 mg/5 ml",
+"10 mg/5 ml",
+"15 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pseudoephedrine",
+"genericName": "Pseudoephedrine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"30 mg",
+"60 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cetirizine",
+"genericName": "Cetirizine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"5 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levocetirizine",
+"genericName": "Levocetirizine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"2.5 mg",
+"5 mg",
+"2.5 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "loratadine",
+"genericName": "Loratadine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"10 mg",
+"5 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "desloratadine",
+"genericName": "Desloratadine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"5 mg",
+"2.5 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fexofenadine",
+"genericName": "Fexofenadine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"60 mg",
+"120 mg",
+"180 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "chlorpheniramine",
+"genericName": "Chlorpheniramine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup",
+"Injection (IM)"
+],
+"strengths": [
+"4 mg",
+"2 mg/5 ml",
+"10 mg"
+],
+"routes": [
+"po",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "diphenhydramine",
+"genericName": "Diphenhydramine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Syrup",
+"Injection"
+],
+"strengths": [
+"12.5 mg/5 ml",
+"50 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "hydroxyzine",
+"genericName": "Hydroxyzine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"25 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pheniramine",
+"genericName": "Pheniramine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"25 mg",
+"22.75 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ketotifen",
+"genericName": "Ketotifen",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"1 mg",
+"1 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cyproheptadine",
+"genericName": "Cyproheptadine",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"4 mg",
+"2 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "xylometazoline",
+"genericName": "Xylometazoline",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Nasal spray/drops"
+],
+"strengths": [
+"0.05%",
+"0.1%"
+],
+"routes": [
+"nasal"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "oxymetazoline",
+"genericName": "Oxymetazoline",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Nasal spray/drops"
+],
+"strengths": [
+"0.025%",
+"0.05%"
+],
+"routes": [
+"nasal"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sodium-chloride-nasal",
+"genericName": "Sodium chloride (nasal)",
+"aliases": [],
+"class": "Respiratory / Allergy",
+"forms": [
+"Nasal spray/drops"
+],
+"strengths": [
+"0.65%",
+"0.9%"
+],
+"routes": [
+"nasal"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "amlodipine",
+"genericName": "Amlodipine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nifedipine",
+"genericName": "Nifedipine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet",
+"Capsule"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"30 mg",
+"60 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "diltiazem",
+"genericName": "Diltiazem",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"30 mg",
+"60 mg",
+"90 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "verapamil",
+"genericName": "Verapamil",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"40 mg",
+"80 mg",
+"120 mg",
+"240 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "enalapril",
+"genericName": "Enalapril",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg",
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lisinopril",
+"genericName": "Lisinopril",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg",
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ramipril",
+"genericName": "Ramipril",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1.25 mg",
+"2.5 mg",
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "perindopril",
+"genericName": "Perindopril",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2 mg",
+"4 mg",
+"5 mg",
+"8 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "captopril",
+"genericName": "Captopril",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"12.5 mg",
+"25 mg",
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "losartan",
+"genericName": "Losartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "valsartan",
+"genericName": "Valsartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"40 mg",
+"80 mg",
+"160 mg",
+"320 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "telmisartan",
+"genericName": "Telmisartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"20 mg",
+"40 mg",
+"80 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "irbesartan",
+"genericName": "Irbesartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"75 mg",
+"150 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "candesartan",
+"genericName": "Candesartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"4 mg",
+"8 mg",
+"16 mg",
+"32 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "olmesartan",
+"genericName": "Olmesartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "atenolol",
+"genericName": "Atenolol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "bisoprolol",
+"genericName": "Bisoprolol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1.25 mg",
+"2.5 mg",
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "metoprolol",
+"genericName": "Metoprolol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg",
+"5 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "carvedilol",
+"genericName": "Carvedilol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"3.125 mg",
+"6.25 mg",
+"12.5 mg",
+"25 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nebivolol",
+"genericName": "Nebivolol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "propranolol",
+"genericName": "Propranolol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg",
+"80 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "labetalol",
+"genericName": "Labetalol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"100 mg",
+"200 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "hydrochlorothiazide",
+"genericName": "Hydrochlorothiazide",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"12.5 mg",
+"25 mg",
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "chlorthalidone",
+"genericName": "Chlorthalidone",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"12.5 mg",
+"25 mg",
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "indapamide",
+"genericName": "Indapamide",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1.5 mg",
+"2.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "furosemide",
+"genericName": "Furosemide",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"20 mg",
+"40 mg",
+"80 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "spironolactone",
+"genericName": "Spironolactone",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "amlodipine-valsartan",
+"genericName": "Amlodipine + Valsartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5/80 mg",
+"5/160 mg",
+"10/160 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "losartan-hydrochlorothiazide",
+"genericName": "Losartan + Hydrochlorothiazide",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50/12.5 mg",
+"100/25 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clonidine",
+"genericName": "Clonidine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.1 mg",
+"0.15 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "methyldopa",
+"genericName": "Methyldopa",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"250 mg",
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "hydralazine",
+"genericName": "Hydralazine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "prazosin",
+"genericName": "Prazosin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"2 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "doxazosin",
+"genericName": "Doxazosin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"2 mg",
+"4 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "isosorbide-mononitrate",
+"genericName": "Isosorbide mononitrate",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"30 mg",
+"60 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "isosorbide-dinitrate",
+"genericName": "Isosorbide dinitrate",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glyceryl-trinitrate",
+"genericName": "Glyceryl trinitrate",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Sublingual tablet",
+"Patch"
+],
+"strengths": [
+"0.5 mg",
+"5 mg",
+"10 mg"
+],
+"routes": [
+"sl",
+"td"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "nicorandil",
+"genericName": "Nicorandil",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "trimetazidine",
+"genericName": "Trimetazidine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"20 mg",
+"35 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ranolazine",
+"genericName": "Ranolazine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ivabradine",
+"genericName": "Ivabradine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"7.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "digoxin",
+"genericName": "Digoxin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"62.5 mcg",
+"125 mcg",
+"250 mcg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "amiodarone",
+"genericName": "Amiodarone",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"100 mg",
+"200 mg",
+"150 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "adenosine",
+"genericName": "Adenosine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"6 mg"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sacubitril-valsartan",
+"genericName": "Sacubitril + Valsartan",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"24/26 mg",
+"49/51 mg",
+"97/103 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "atorvastatin",
+"genericName": "Atorvastatin",
+"aliases": [
+"Lipitor"
+],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg",
+"80 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "rosuvastatin",
+"genericName": "Rosuvastatin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "simvastatin",
+"genericName": "Simvastatin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pravastatin",
+"genericName": "Pravastatin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fenofibrate",
+"genericName": "Fenofibrate",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Capsule",
+"Tablet"
+],
+"strengths": [
+"67 mg",
+"160 mg",
+"200 mg",
+"145 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "gemfibrozil",
+"genericName": "Gemfibrozil",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"300 mg",
+"600 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ezetimibe",
+"genericName": "Ezetimibe",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clopidogrel",
+"genericName": "Clopidogrel",
+"aliases": [
+"Plavix"
+],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"75 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ticagrelor",
+"genericName": "Ticagrelor",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"60 mg",
+"90 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "prasugrel",
+"genericName": "Prasugrel",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "warfarin",
+"genericName": "Warfarin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"2 mg",
+"3 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "rivaroxaban",
+"genericName": "Rivaroxaban",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"10 mg",
+"15 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "apixaban",
+"genericName": "Apixaban",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dabigatran",
+"genericName": "Dabigatran",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"75 mg",
+"110 mg",
+"150 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "enoxaparin",
+"genericName": "Enoxaparin",
+"aliases": [
+"Clexane"
+],
+"class": "Cardiovascular",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"20 mg",
+"40 mg",
+"60 mg",
+"80 mg",
+"100 mg"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "heparin",
+"genericName": "Heparin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1000 IU",
+"5000 IU"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tranexamic-acid",
+"genericName": "Tranexamic acid",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"250 mg",
+"500 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "phytomenadione-vitamin-k",
+"genericName": "Phytomenadione (Vitamin K)",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"10 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cilostazol",
+"genericName": "Cilostazol",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pentoxifylline",
+"genericName": "Pentoxifylline",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "diosmin-hesperidin",
+"genericName": "Diosmin + Hesperidin",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"450/50 mg",
+"900/100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "adrenaline",
+"genericName": "Adrenaline",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "atropine",
+"genericName": "Atropine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Injection"
+],
+"strengths": [
+"0.6 mg",
+"1 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dopamine",
+"genericName": "Dopamine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"200 mg"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dobutamine",
+"genericName": "Dobutamine",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"250 mg"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "noradrenaline",
+"genericName": "Noradrenaline",
+"aliases": [],
+"class": "Cardiovascular",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"2 mg",
+"4 mg",
+"8 mg"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "metformin",
+"genericName": "Metformin",
+"aliases": [
+"Glucophage"
+],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg",
+"850 mg",
+"1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glimepiride",
+"genericName": "Glimepiride",
+"aliases": [
+"Amaryl"
+],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"2 mg",
+"3 mg",
+"4 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "gliclazide",
+"genericName": "Gliclazide",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"30 mg",
+"60 mg",
+"80 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glibenclamide",
+"genericName": "Glibenclamide",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glipizide",
+"genericName": "Glipizide",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pioglitazone",
+"genericName": "Pioglitazone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"15 mg",
+"30 mg",
+"45 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sitagliptin",
+"genericName": "Sitagliptin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "vildagliptin",
+"genericName": "Vildagliptin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "linagliptin",
+"genericName": "Linagliptin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "saxagliptin",
+"genericName": "Saxagliptin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "empagliflozin",
+"genericName": "Empagliflozin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"25 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dapagliflozin",
+"genericName": "Dapagliflozin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sitagliptin-metformin",
+"genericName": "Sitagliptin + Metformin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50/500 mg",
+"50/850 mg",
+"50/1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "vildagliptin-metformin",
+"genericName": "Vildagliptin + Metformin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50/500 mg",
+"50/850 mg",
+"50/1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glimepiride-metformin",
+"genericName": "Glimepiride + Metformin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1/500 mg",
+"2/500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "insulin-regular-soluble",
+"genericName": "Insulin regular (soluble)",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"100 IU/ml"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "insulin-nph-isophane",
+"genericName": "Insulin NPH (isophane)",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"100 IU/ml"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "insulin-glargine",
+"genericName": "Insulin glargine",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"100 IU/ml"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "insulin-aspart",
+"genericName": "Insulin aspart",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"100 IU/ml"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "insulin-lispro",
+"genericName": "Insulin lispro",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"100 IU/ml"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "insulin-degludec",
+"genericName": "Insulin degludec",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"100 IU/ml",
+"200 IU/ml"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "insulin-premixed-30-70",
+"genericName": "Insulin premixed 30/70",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"100 IU/ml"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levothyroxine",
+"genericName": "Levothyroxine",
+"aliases": [
+"Eltroxin"
+],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mcg",
+"50 mcg",
+"75 mcg",
+"100 mcg",
+"125 mcg",
+"150 mcg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "carbimazole",
+"genericName": "Carbimazole",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "methimazole",
+"genericName": "Methimazole",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "propylthiouracil",
+"genericName": "Propylthiouracil",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "prednisolone",
+"genericName": "Prednisolone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"20 mg",
+"40 mg",
+"5 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "prednisone",
+"genericName": "Prednisone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "methylprednisolone",
+"genericName": "Methylprednisolone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"4 mg",
+"16 mg",
+"40 mg",
+"125 mg",
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "hydrocortisone",
+"genericName": "Hydrocortisone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet",
+"Injection (IV)",
+"Cream"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"100 mg",
+"250 mg",
+"1%"
+],
+"routes": [
+"po",
+"iv",
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dexamethasone",
+"genericName": "Dexamethasone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet",
+"Injection",
+"Eye drops"
+],
+"strengths": [
+"0.5 mg",
+"4 mg",
+"8 mg",
+"0.1%"
+],
+"routes": [
+"po",
+"iv",
+"im",
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "betamethasone",
+"genericName": "Betamethasone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet",
+"Injection",
+"Cream"
+],
+"strengths": [
+"0.5 mg",
+"4 mg",
+"0.05%",
+"0.1%"
+],
+"routes": [
+"po",
+"iv",
+"im",
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fludrocortisone",
+"genericName": "Fludrocortisone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.1 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "triamcinolone",
+"genericName": "Triamcinolone",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection",
+"Cream"
+],
+"strengths": [
+"10 mg",
+"40 mg",
+"0.1%"
+],
+"routes": [
+"iv",
+"im",
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clobetasol",
+"genericName": "Clobetasol",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Cream",
+"Ointment"
+],
+"strengths": [
+"0.05%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cabergoline",
+"genericName": "Cabergoline",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "bromocriptine",
+"genericName": "Bromocriptine",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "desmopressin",
+"genericName": "Desmopressin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.1 mg",
+"0.2 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "alendronate",
+"genericName": "Alendronate",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"35 mg",
+"70 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "calcium-carbonate",
+"genericName": "Calcium carbonate",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg",
+"600 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "calcium-carbonate-vitamin-d3",
+"genericName": "Calcium carbonate + Vitamin D3",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg/200 IU",
+"600 mg/400 IU"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "alfacalcidol",
+"genericName": "Alfacalcidol",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"0.25 mcg",
+"0.5 mcg",
+"1 mcg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "calcitriol",
+"genericName": "Calcitriol",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"0.25 mcg",
+"0.5 mcg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sevelamer",
+"genericName": "Sevelamer",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400 mg",
+"800 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "erythropoietin",
+"genericName": "Erythropoietin",
+"aliases": [],
+"class": "Endocrine / Diabetes",
+"forms": [
+"Injection (SC)"
+],
+"strengths": [
+"2000 IU",
+"4000 IU",
+"10000 IU"
+],
+"routes": [
+"sc"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "vitamin-d3-cholecalciferol",
+"genericName": "Vitamin D3 (Cholecalciferol)",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Capsule",
+"Injection",
+"Drops"
+],
+"strengths": [
+"1000 IU",
+"2000 IU",
+"5000 IU",
+"50000 IU",
+"200000 IU",
+"600000 IU",
+"400 IU/ml",
+"800 IU/ml"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "methylcobalamin",
+"genericName": "Methylcobalamin",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"500 mcg",
+"1500 mcg",
+"1000 mcg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cyanocobalamin",
+"genericName": "Cyanocobalamin",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1000 mcg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "thiamine-vitamin-b1",
+"genericName": "Thiamine (Vitamin B1)",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg",
+"100 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pyridoxine-vitamin-b6",
+"genericName": "Pyridoxine (Vitamin B6)",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "vitamin-c",
+"genericName": "Vitamin C",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"100 mg",
+"250 mg",
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "vitamin-e",
+"genericName": "Vitamin E",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"100 IU",
+"200 IU",
+"400 IU"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "vitamin-a",
+"genericName": "Vitamin A",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"10000 IU",
+"25000 IU"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "folic-acid",
+"genericName": "Folic acid",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ferrous-sulfate",
+"genericName": "Ferrous sulfate",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"325 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ferrous-fumarate",
+"genericName": "Ferrous fumarate",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"305 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "iron-polymaltose",
+"genericName": "Iron polymaltose",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet",
+"Syrup",
+"Injection (IV)"
+],
+"strengths": [
+"100 mg",
+"50 mg/5 ml"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "iron-sucrose",
+"genericName": "Iron sucrose",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"100 mg"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ferric-carboxymaltose",
+"genericName": "Ferric carboxymaltose",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"500 mg"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "magnesium-oxide",
+"genericName": "Magnesium oxide",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"250 mg",
+"400 mg",
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "potassium-chloride",
+"genericName": "Potassium chloride",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"600 mg",
+"750 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sodium-bicarbonate",
+"genericName": "Sodium bicarbonate",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet",
+"Injection (IV)"
+],
+"strengths": [
+"500 mg",
+"8.4%"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "calcium-gluconate",
+"genericName": "Calcium gluconate",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"10%"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "magnesium-sulfate",
+"genericName": "Magnesium sulfate",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"50%"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "biotin",
+"genericName": "Biotin",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5000 mcg",
+"10000 mcg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "alpha-lipoic-acid",
+"genericName": "Alpha lipoic acid",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"300 mg",
+"600 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "omega-3-fatty-acids",
+"genericName": "Omega-3 fatty acids",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"500 mg",
+"1000 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sodium-chloride-normal-saline",
+"genericName": "Sodium chloride (normal saline)",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"0.45%",
+"0.9%"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ringer-s-lactate",
+"genericName": "Ringer's lactate",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"500 ml",
+"1000 ml"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dextrose",
+"genericName": "Dextrose",
+"aliases": [],
+"class": "Vitamins / Minerals / Fluids",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"5%",
+"10%",
+"25%",
+"50%"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "phenytoin",
+"genericName": "Phenytoin",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Capsule",
+"Injection (IV)"
+],
+"strengths": [
+"100 mg",
+"300 mg",
+"250 mg"
+],
+"routes": [
+"po",
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sodium-valproate",
+"genericName": "Sodium valproate",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"200 mg",
+"300 mg",
+"500 mg",
+"200 mg/5 ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levetiracetam",
+"genericName": "Levetiracetam",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Syrup"
+],
+"strengths": [
+"250 mg",
+"500 mg",
+"750 mg",
+"1000 mg",
+"100 mg/ml"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lamotrigine",
+"genericName": "Lamotrigine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg",
+"200 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "topiramate",
+"genericName": "Topiramate",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "phenobarbitone",
+"genericName": "Phenobarbitone",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"15 mg",
+"30 mg",
+"60 mg",
+"200 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clonazepam",
+"genericName": "Clonazepam",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.5 mg",
+"1 mg",
+"2 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "diazepam",
+"genericName": "Diazepam",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"2 mg",
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lorazepam",
+"genericName": "Lorazepam",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"1 mg",
+"2 mg",
+"4 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "alprazolam",
+"genericName": "Alprazolam",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.25 mg",
+"0.5 mg",
+"1 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "midazolam",
+"genericName": "Midazolam",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Injection"
+],
+"strengths": [
+"5 mg",
+"15 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "zolpidem",
+"genericName": "Zolpidem",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "melatonin",
+"genericName": "Melatonin",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"3 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "escitalopram",
+"genericName": "Escitalopram",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sertraline",
+"genericName": "Sertraline",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "fluoxetine",
+"genericName": "Fluoxetine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "paroxetine",
+"genericName": "Paroxetine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"30 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "citalopram",
+"genericName": "Citalopram",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg",
+"40 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "venlafaxine",
+"genericName": "Venlafaxine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"37.5 mg",
+"75 mg",
+"150 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mirtazapine",
+"genericName": "Mirtazapine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"15 mg",
+"30 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "trazodone",
+"genericName": "Trazodone",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "risperidone",
+"genericName": "Risperidone",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.5 mg",
+"1 mg",
+"2 mg",
+"3 mg",
+"4 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "olanzapine",
+"genericName": "Olanzapine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg",
+"10 mg",
+"15 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "quetiapine",
+"genericName": "Quetiapine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg",
+"200 mg",
+"300 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "aripiprazole",
+"genericName": "Aripiprazole",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"15 mg",
+"30 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "haloperidol",
+"genericName": "Haloperidol",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"0.5 mg",
+"1.5 mg",
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "chlorpromazine",
+"genericName": "Chlorpromazine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lithium",
+"genericName": "Lithium",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"200 mg",
+"300 mg",
+"400 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "donepezil",
+"genericName": "Donepezil",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levodopa-carbidopa",
+"genericName": "Levodopa + Carbidopa",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"100/25 mg",
+"250/25 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pramipexole",
+"genericName": "Pramipexole",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.125 mg",
+"0.25 mg",
+"0.5 mg",
+"1 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "trihexyphenidyl",
+"genericName": "Trihexyphenidyl",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sumatriptan",
+"genericName": "Sumatriptan",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet",
+"Nasal spray/drops"
+],
+"strengths": [
+"50 mg",
+"100 mg",
+"20 mg"
+],
+"routes": [
+"po",
+"nasal"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "rizatriptan",
+"genericName": "Rizatriptan",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "flunarizine",
+"genericName": "Flunarizine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "piracetam",
+"genericName": "Piracetam",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"400 mg",
+"800 mg",
+"1200 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "pyridostigmine",
+"genericName": "Pyridostigmine",
+"aliases": [],
+"class": "Neurology / Psychiatry",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"60 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tamsulosin",
+"genericName": "Tamsulosin",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"0.2 mg",
+"0.4 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "finasteride",
+"genericName": "Finasteride",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dutasteride",
+"genericName": "Dutasteride",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"0.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "oxybutynin",
+"genericName": "Oxybutynin",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "solifenacin",
+"genericName": "Solifenacin",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tolterodine",
+"genericName": "Tolterodine",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"2 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sildenafil",
+"genericName": "Sildenafil",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg",
+"100 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tadalafil",
+"genericName": "Tadalafil",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "norethisterone",
+"genericName": "Norethisterone",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "medroxyprogesterone",
+"genericName": "Medroxyprogesterone",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"5 mg",
+"10 mg",
+"150 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "progesterone",
+"genericName": "Progesterone",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Capsule",
+"Pessary"
+],
+"strengths": [
+"100 mg",
+"200 mg",
+"400 mg"
+],
+"routes": [
+"po",
+"pv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dydrogesterone",
+"genericName": "Dydrogesterone",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levonorgestrel-ethinylestradiol",
+"genericName": "Levonorgestrel + Ethinylestradiol",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"150/30 mcg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "levonorgestrel",
+"genericName": "Levonorgestrel",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"0.75 mg",
+"1.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "letrozole",
+"genericName": "Letrozole",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clomiphene",
+"genericName": "Clomiphene",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "estradiol-valerate",
+"genericName": "Estradiol valerate",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg",
+"2 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "oxytocin",
+"genericName": "Oxytocin",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Injection"
+],
+"strengths": [
+"5 IU",
+"10 IU"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "methylergometrine",
+"genericName": "Methylergometrine",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet",
+"Injection"
+],
+"strengths": [
+"0.125 mg",
+"0.2 mg"
+],
+"routes": [
+"po",
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tamoxifen",
+"genericName": "Tamoxifen",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "anastrozole",
+"genericName": "Anastrozole",
+"aliases": [],
+"class": "Urology / Gynaecology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"1 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "isotretinoin",
+"genericName": "Isotretinoin",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tretinoin",
+"genericName": "Tretinoin",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Cream"
+],
+"strengths": [
+"0.025%",
+"0.05%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "adapalene",
+"genericName": "Adapalene",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Gel"
+],
+"strengths": [
+"0.1%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "benzoyl-peroxide",
+"genericName": "Benzoyl peroxide",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Gel"
+],
+"strengths": [
+"2.5%",
+"5%",
+"10%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clindamycin-topical",
+"genericName": "Clindamycin (topical)",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Gel"
+],
+"strengths": [
+"1%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "hydroquinone",
+"genericName": "Hydroquinone",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Cream"
+],
+"strengths": [
+"2%",
+"4%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "silver-sulfadiazine",
+"genericName": "Silver sulfadiazine",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Cream"
+],
+"strengths": [
+"1%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "povidone-iodine",
+"genericName": "Povidone iodine",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Ointment",
+"Lotion",
+"Mouthwash"
+],
+"strengths": [
+"5%",
+"10%",
+"1%"
+],
+"routes": [
+"topical",
+"rinse"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "urea",
+"genericName": "Urea",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Cream"
+],
+"strengths": [
+"10%",
+"20%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "salicylic-acid",
+"genericName": "Salicylic acid",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Ointment"
+],
+"strengths": [
+"2%",
+"5%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tacrolimus",
+"genericName": "Tacrolimus",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Ointment",
+"Capsule"
+],
+"strengths": [
+"0.03%",
+"0.1%",
+"0.5 mg",
+"1 mg",
+"5 mg"
+],
+"routes": [
+"topical",
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "minoxidil",
+"genericName": "Minoxidil",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Lotion"
+],
+"strengths": [
+"2%",
+"5%"
+],
+"routes": [
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "methotrexate",
+"genericName": "Methotrexate",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"2.5 mg",
+"7.5 mg",
+"10 mg",
+"15 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sulfasalazine",
+"genericName": "Sulfasalazine",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "azathioprine",
+"genericName": "Azathioprine",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"25 mg",
+"50 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "leflunomide",
+"genericName": "Leflunomide",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"10 mg",
+"20 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "mycophenolate",
+"genericName": "Mycophenolate",
+"aliases": [],
+"class": "Dermatology / Immunology",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"250 mg",
+"500 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "moxifloxacin-eye",
+"genericName": "Moxifloxacin (eye)",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.5%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ciprofloxacin-eye-ear",
+"genericName": "Ciprofloxacin (eye/ear)",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops",
+"Ear drops"
+],
+"strengths": [
+"0.3%"
+],
+"routes": [
+"ophth",
+"otic"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tobramycin",
+"genericName": "Tobramycin",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.3%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "gentamicin-eye",
+"genericName": "Gentamicin (eye)",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.3%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ofloxacin-eye-ear",
+"genericName": "Ofloxacin (eye/ear)",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops",
+"Ear drops"
+],
+"strengths": [
+"0.3%"
+],
+"routes": [
+"ophth",
+"otic"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "prednisolone-acetate",
+"genericName": "Prednisolone acetate",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"1%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "timolol",
+"genericName": "Timolol",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.25%",
+"0.5%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "latanoprost",
+"genericName": "Latanoprost",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.005%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "brimonidine",
+"genericName": "Brimonidine",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.15%",
+"0.2%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "dorzolamide",
+"genericName": "Dorzolamide",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"2%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "carboxymethylcellulose",
+"genericName": "Carboxymethylcellulose",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.5%",
+"1%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "olopatadine",
+"genericName": "Olopatadine",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.1%",
+"0.2%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "tropicamide",
+"genericName": "Tropicamide",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.5%",
+"1%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "cyclopentolate",
+"genericName": "Cyclopentolate",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"1%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ketorolac-eye",
+"genericName": "Ketorolac (eye)",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Eye drops"
+],
+"strengths": [
+"0.4%",
+"0.5%"
+],
+"routes": [
+"ophth"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "acetazolamide",
+"genericName": "Acetazolamide",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Tablet"
+],
+"strengths": [
+"250 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "clotrimazole-ear",
+"genericName": "Clotrimazole (ear)",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Ear drops"
+],
+"strengths": [
+"1%"
+],
+"routes": [
+"otic"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "sodium-bicarbonate-ear",
+"genericName": "Sodium bicarbonate (ear)",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Ear drops"
+],
+"strengths": [
+"5%"
+],
+"routes": [
+"otic"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "chlorhexidine",
+"genericName": "Chlorhexidine",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Mouthwash"
+],
+"strengths": [
+"0.12%",
+"0.2%"
+],
+"routes": [
+"rinse"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "benzydamine",
+"genericName": "Benzydamine",
+"aliases": [],
+"class": "Eye / Ear / Mouth",
+"forms": [
+"Mouthwash"
+],
+"strengths": [
+"0.15%"
+],
+"routes": [
+"rinse"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lidocaine",
+"genericName": "Lidocaine",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection",
+"Gel",
+"Cream"
+],
+"strengths": [
+"1%",
+"2%",
+"5%"
+],
+"routes": [
+"iv",
+"im",
+"topical"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "lidocaine-adrenaline",
+"genericName": "Lidocaine + Adrenaline",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"2%/1:80000"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "bupivacaine",
+"genericName": "Bupivacaine",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"0.25%",
+"0.5%"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "ketamine",
+"genericName": "Ketamine",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"50 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "propofol",
+"genericName": "Propofol",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection (IV)"
+],
+"strengths": [
+"10 mg/ml"
+],
+"routes": [
+"iv"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "neostigmine",
+"genericName": "Neostigmine",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"0.5 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glycopyrrolate",
+"genericName": "Glycopyrrolate",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"0.2 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "naloxone",
+"genericName": "Naloxone",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"0.4 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "flumazenil",
+"genericName": "Flumazenil",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"0.5 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "glucagon",
+"genericName": "Glucagon",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Injection"
+],
+"strengths": [
+"1 mg"
+],
+"routes": [
+"iv",
+"im"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+},
+{
+"id": "orlistat",
+"genericName": "Orlistat",
+"aliases": [],
+"class": "Anaesthesia / Emergency",
+"forms": [
+"Capsule"
+],
+"strengths": [
+"60 mg",
+"120 mg"
+],
+"routes": [
+"po"
+],
+"verification": {
+"status": "starter formulary entry, verify strength, availability and dose before prescribing",
+"source": "General reference list"
+},
+"pregnancyLactation": "Review current pregnancy and lactation guidance."
+}
+]
