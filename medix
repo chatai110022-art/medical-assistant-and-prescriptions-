@@ -1,0 +1,121 @@
+[
+{
+"id": "po",
+"label": "Oral",
+"units": [
+"tablet",
+"capsule",
+"ml",
+"sachet",
+"drops",
+"spoon"
+]
+},
+{
+"id": "iv",
+"label": "Intravenous (IV)",
+"units": [
+"mg",
+"ml",
+"vial",
+"ampoule"
+],
+"warning": "IV: verify product, concentration, dilution, rate and monitoring."
+},
+{
+"id": "im",
+"label": "Intramuscular (IM)",
+"units": [
+"mg",
+"ml",
+"vial",
+"ampoule"
+],
+"warning": "IM: verify product, dose and injection site."
+},
+{
+"id": "sc",
+"label": "Subcutaneous (SC)",
+"units": [
+"IU",
+"mg",
+"ml",
+"pen dose"
+],
+"warning": "SC: verify product, dose and device."
+},
+{
+"id": "topical",
+"label": "Topical",
+"units": [
+"apply",
+"thin layer"
+]
+},
+{
+"id": "ophth",
+"label": "Eye (ophthalmic)",
+"units": [
+"drops"
+]
+},
+{
+"id": "otic",
+"label": "Ear (otic)",
+"units": [
+"drops"
+]
+},
+{
+"id": "nasal",
+"label": "Nasal",
+"units": [
+"drops",
+"spray"
+]
+},
+{
+"id": "inh",
+"label": "Inhalation",
+"units": [
+"puff",
+"puffs",
+"nebule"
+]
+},
+{
+"id": "pr",
+"label": "Rectal",
+"units": [
+"suppository"
+]
+},
+{
+"id": "pv",
+"label": "Vaginal",
+"units": [
+"pessary"
+]
+},
+{
+"id": "td",
+"label": "Transdermal",
+"units": [
+"patch"
+]
+},
+{
+"id": "sl",
+"label": "Sublingual",
+"units": [
+"tablet"
+]
+},
+{
+"id": "rinse",
+"label": "Mouth rinse",
+"units": [
+"ml"
+]
+}
+]
