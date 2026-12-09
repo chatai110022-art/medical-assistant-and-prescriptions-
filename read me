@@ -1,0 +1,19 @@
+# Clinical Assistant
+
+Clinical Assistant is a focused, browser-first workspace for outpatient documentation, symptom review, medication planning, safety prompts, AI-assisted clinical decision support, and printable prescriptions.
+
+The interface is a dependency-light HTML/CSS/JavaScript application. It keeps patient drafts and records in the browser, uses bundled JSON data for medication and administration-route lookups, and exposes the optional AI support endpoint through a Netlify Function.
+
+## Run locally
+
+Serve the project with any static server that supports the included Netlify configuration. The local prescription checker runs in the browser; the optional AI review uses Netlify AI Gateway from the server-side function and may be protected with the optional `ACCESS_CODE` setting.
+
+## Project structure
+
+- `index.html` — the complete application interface and client-side behavior
+- `rx-patch.js` — prescription logo enhancement loaded after the main page script
+- `data/` — medication and administration-route data
+- `assets/` — prescription reference material and branding
+- `netlify/functions/clinical-support.mjs` — optional clinician-reviewable AI support endpoint
+
+Clinical decision support is advisory only. Clinicians remain responsible for reviewing and approving every diagnosis, interaction warning, medication, and prescription.
