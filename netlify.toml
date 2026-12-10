@@ -1,0 +1,7 @@
+[build]
+  # No package manager, framework or build step: the site is plain HTML/CSS/JS.
+  command = ""
+  # The site is served from the repository root.
+  publish = "."
+  # Netlify Functions live here (clinical-support.mjs -> /api/clinical-support).
+  functions = "netlify/functions"
